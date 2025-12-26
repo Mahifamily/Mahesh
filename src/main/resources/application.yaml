@@ -1,0 +1,7 @@
+application:
+  name: devopspipeline
+  package: devopspipeline.devopspipeline
+spring:
+  application:
+    name: ${application.name}
+
